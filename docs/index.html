@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HireHub — Desktop Recruitment Management</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/general.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/features.css">
+  <link rel="stylesheet" href="styles/tech.css">
+  <link rel="stylesheet" href="styles/architecture.css">
+  <link rel="stylesheet" href="styles/schema.css">
+  <link rel="stylesheet" href="styles/setup.css">
+  <link rel="stylesheet" href="styles/footer.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <div class="header">
+    <div class="left-section">
+      <div class="logo-icon">&#9670;</div>
+      <div class="logo-text">HireHub</div>
+    </div>
+
+    <div class="right-section">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#tech-stack">Tech Stack</a>
+      <a class="nav-link" href="#architecture">Architecture</a>
+      <a class="nav-link" href="#schema">Schema</a>
+      <a class="nav-link" href="#setup">Setup</a>
+      <a class="nav-link github-button" href="https://github.com" target="_blank">
+        <img class="github-icon" src="icons/github.svg" alt="GitHub">
+        GitHub
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <div class="hero-section" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">C++17 &bull; Qt 6 &bull; SQLite</div>
+      <div class="hero-title">HireHub</div>
+      <div class="hero-subtitle">
+        A desktop recruitment management application with role-based dashboards
+        for Candidates, Recruiters, and Admins.
+      </div>
+      <div class="hero-buttons">
+        <a class="hero-btn hero-btn-primary" href="#setup">Get Started</a>
+        <a class="hero-btn hero-btn-secondary" href="#features">Explore Features</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-window">
+        <div class="window-bar">
+          <div class="window-dot dot-red"></div>
+          <div class="window-dot dot-yellow"></div>
+          <div class="window-dot dot-green"></div>
+          <div class="window-title">HireHub — Login</div>
+        </div>
+        <div class="window-body">
+          <div class="mock-form">
+            <div class="mock-logo">&#9670; HireHub</div>
+            <div class="mock-input">admin@hirehub.com</div>
+            <div class="mock-input mock-password">&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;</div>
+            <div class="mock-select">Role: Recruiter</div>
+            <div class="mock-btn">Sign In</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FEATURES ==================== -->
+  <div class="features-section" id="features">
+    <div class="section-header">
+      <div class="section-label">Features</div>
+      <div class="section-title">Everything you need in a job portal</div>
+      <div class="section-subtitle">
+        Three user roles, end-to-end recruitment workflow, and a clean desktop experience.
+      </div>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">&#128100;</div>
+        <div class="feature-title">Role-Based Access</div>
+        <div class="feature-desc">
+          Three distinct roles — Candidate, Recruiter, and Admin — each with
+          a tailored dashboard and permissions.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">&#128188;</div>
+        <div class="feature-title">Job Posting</div>
+        <div class="feature-desc">
+          Recruiters can post jobs with title, location, required skills,
+          salary, minimum experience, and description.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">&#128269;</div>
+        <div class="feature-title">Job Discovery</div>
+        <div class="feature-desc">
+          Candidates browse all open positions and apply with a single click.
+          Duplicate applications are automatically prevented.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">&#128202;</div>
+        <div class="feature-title">Application Tracking</div>
+        <div class="feature-desc">
+          Real-time status updates — APPLIED, SHORTLISTED, SELECTED, or REJECTED — 
+          visible to both candidates and recruiters.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">&#128274;</div>
+        <div class="feature-title">Secure Authentication</div>
+        <div class="feature-desc">
+          Salted SHA-256 password hashing with prepared SQL statements
+          preventing injection attacks.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">&#128736;</div>
+        <div class="feature-title">Admin Overview</div>
+        <div class="feature-desc">
+          Administrators can view all registered users, their roles,
+          and registration dates from a central dashboard.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ROLE DASHBOARDS ==================== -->
+  <div class="roles-section">
+    <div class="section-header">
+      <div class="section-label">Dashboards</div>
+      <div class="section-title">A tailored experience for every role</div>
+    </div>
+
+    <div class="roles-grid">
+      <div class="role-card role-candidate">
+        <div class="role-header-bar">Candidate Dashboard</div>
+        <div class="role-body">
+          <div class="role-icon">&#127891;</div>
+          <div class="role-name">Candidate</div>
+          <div class="role-features">
+            <div class="role-feature">&#10003; Browse all open jobs</div>
+            <div class="role-feature">&#10003; One-click apply</div>
+            <div class="role-feature">&#10003; Track application status</div>
+            <div class="role-feature">&#10003; View applied positions</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="role-card role-recruiter">
+        <div class="role-header-bar">Recruiter Dashboard</div>
+        <div class="role-body">
+          <div class="role-icon">&#128188;</div>
+          <div class="role-name">Recruiter</div>
+          <div class="role-features">
+            <div class="role-feature">&#10003; Post new job listings</div>
+            <div class="role-feature">&#10003; View all applicants</div>
+            <div class="role-feature">&#10003; Update application status</div>
+            <div class="role-feature">&#10003; Manage job postings</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="role-card role-admin">
+        <div class="role-header-bar">Administrator Dashboard</div>
+        <div class="role-body">
+          <div class="role-icon">&#128737;</div>
+          <div class="role-name">Admin</div>
+          <div class="role-features">
+            <div class="role-feature">&#10003; View all users</div>
+            <div class="role-feature">&#10003; Monitor registrations</div>
+            <div class="role-feature">&#10003; System oversight</div>
+            <div class="role-feature">&#10003; User role management</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TECH STACK ==================== -->
+  <div class="tech-section" id="tech-stack">
+    <div class="section-header">
+      <div class="section-label">Tech Stack</div>
+      <div class="section-title">Built with modern, reliable technologies</div>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon-box">C++</div>
+        <div class="tech-name">C++17</div>
+        <div class="tech-desc">Modern C++ with smart pointers, move semantics, and clean OOP patterns.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-icon-box">Qt</div>
+        <div class="tech-name">Qt 6 Widgets</div>
+        <div class="tech-desc">Native desktop UI with custom-styled forms, tables, and combo boxes.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-icon-box">DB</div>
+        <div class="tech-name">SQLite</div>
+        <div class="tech-desc">Zero-configuration embedded database. No server setup required.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-icon-box">CM</div>
+        <div class="tech-name">CMake</div>
+        <div class="tech-desc">Cross-compiler build system with Qt integration for easy builds.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ARCHITECTURE ==================== -->
+  <div class="architecture-section" id="architecture">
+    <div class="section-header">
+      <div class="section-label">Architecture</div>
+      <div class="section-title">Clean separation of concerns</div>
+      <div class="section-subtitle">
+        Three distinct layers keep the codebase maintainable and extensible.
+      </div>
+    </div>
+
+    <div class="arch-diagram">
+      <div class="arch-layer arch-ui">
+        <div class="arch-layer-label">UI Layer</div>
+        <div class="arch-boxes">
+          <div class="arch-box">MainWindow</div>
+          <div class="arch-box">DashboardWindow</div>
+        </div>
+        <div class="arch-tech">Qt 6 Widgets &bull; QStackedWidget &bull; Custom Stylesheets</div>
+      </div>
+
+      <div class="arch-arrow">&#8595;</div>
+
+      <div class="arch-layer arch-auth">
+        <div class="arch-layer-label">Auth Layer</div>
+        <div class="arch-boxes">
+          <div class="arch-box">AuthService</div>
+          <div class="arch-box">User Model</div>
+        </div>
+        <div class="arch-tech">Registration &bull; Login &bull; Salted Hashing &bull; Polymorphism</div>
+      </div>
+
+      <div class="arch-arrow">&#8595;</div>
+
+      <div class="arch-layer arch-db">
+        <div class="arch-layer-label">Database Layer</div>
+        <div class="arch-boxes">
+          <div class="arch-box">Database (Singleton)</div>
+        </div>
+        <div class="arch-tech">QSqlDatabase &bull; Prepared Statements &bull; Auto-Schema &bull; FK Enforcement</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DATABASE SCHEMA ==================== -->
+  <div class="schema-section" id="schema">
+    <div class="section-header">
+      <div class="section-label">Database</div>
+      <div class="section-title">Relational schema with integrity constraints</div>
+    </div>
+
+    <div class="schema-grid">
+      <div class="schema-table">
+        <div class="schema-table-header">Users</div>
+        <div class="schema-row">
+          <div class="schema-col-name">user_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">PK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">name</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">NOT NULL</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">email</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">UNIQUE</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">password_hash</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">NOT NULL</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">password_salt</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">NOT NULL</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">role</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">CHECK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">created_at</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">DEFAULT</div>
+        </div>
+      </div>
+
+      <div class="schema-table">
+        <div class="schema-table-header">Jobs</div>
+        <div class="schema-row">
+          <div class="schema-col-name">job_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">PK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">recruiter_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">FK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">job_title</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">NOT NULL</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">required_skills</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key"></div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">location</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key"></div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">salary</div>
+          <div class="schema-col-type">REAL</div>
+          <div class="schema-col-key">CHECK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">status</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">CHECK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">posted_at</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">DEFAULT</div>
+        </div>
+      </div>
+
+      <div class="schema-table">
+        <div class="schema-table-header">Applications</div>
+        <div class="schema-row">
+          <div class="schema-col-name">application_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">PK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">candidate_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">FK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">job_id</div>
+          <div class="schema-col-type">INTEGER</div>
+          <div class="schema-col-key">FK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">status</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">CHECK</div>
+        </div>
+        <div class="schema-row">
+          <div class="schema-col-name">applied_at</div>
+          <div class="schema-col-type">TEXT</div>
+          <div class="schema-col-key">DEFAULT</div>
+        </div>
+        <div class="schema-row schema-unique">
+          <div class="schema-col-name">UNIQUE</div>
+          <div class="schema-col-type" style="flex: 2;">(candidate_id, job_id)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="schema-relations">
+      <div class="relation-line">
+        <div class="relation-from">Jobs.recruiter_id</div>
+        <div class="relation-arrow">&#8594;</div>
+        <div class="relation-to">Recruiters.user_id</div>
+      </div>
+      <div class="relation-line">
+        <div class="relation-from">Applications.job_id</div>
+        <div class="relation-arrow">&#8594;</div>
+        <div class="relation-to">Jobs.job_id</div>
+      </div>
+      <div class="relation-line">
+        <div class="relation-from">Applications.candidate_id</div>
+        <div class="relation-arrow">&#8594;</div>
+        <div class="relation-to">Candidates.user_id</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SETUP ==================== -->
+  <div class="setup-section" id="setup">
+    <div class="section-header">
+      <div class="section-label">Getting Started</div>
+      <div class="section-title">Build and run in minutes</div>
+    </div>
+
+    <div class="setup-grid">
+      <div class="setup-step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <div class="step-title">Prerequisites</div>
+          <div class="step-desc">
+            Install Qt 6 (Widgets + SQL modules), a C++17 compiler (MinGW or MSVC),
+            and CMake 3.21+.
+          </div>
+        </div>
+      </div>
+
+      <div class="setup-step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <div class="step-title">Create the database</div>
+          <div class="step-desc">
+            Run the SQL setup script to create the tables:
+          </div>
+          <div class="code-block">sqlite3 hirehub.db ".read database/hirehub.sql"</div>
+        </div>
+      </div>
+
+      <div class="setup-step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <div class="step-title">Build with CMake</div>
+          <div class="step-desc">
+            Configure and build the project from VS Code terminal:
+          </div>
+          <div class="code-block">cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/Qt/6.8.3/mingw_64"
+cmake --build build --config Release</div>
+        </div>
+      </div>
+
+      <div class="setup-step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <div class="step-title">Run HireHub</div>
+          <div class="step-desc">
+            Launch the executable, register an account, and explore your
+            role-specific dashboard.
+          </div>
+          <div class="code-block">.\build\HireHub.exe</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ROADMAP ==================== -->
+  <div class="roadmap-section">
+    <div class="section-header">
+      <div class="section-label">Roadmap</div>
+      <div class="section-title">What's coming next</div>
+    </div>
+
+    <div class="roadmap-grid">
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Argon2id password hashing</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Resume upload with validation</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Job search filters and pagination</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Interview scheduling system</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Admin charts and reports</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-status planned">Planned</div>
+        <div class="roadmap-text">Automated testing suite</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <div class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <div class="footer-logo">&#9670; HireHub</div>
+        <div class="footer-tagline">Desktop Recruitment Management</div>
+      </div>
+      <div class="footer-right">
+        <div class="footer-tech">Built with C++17 &bull; Qt 6 &bull; SQLite &bull; CMake</div>
+        <div class="footer-copy">&copy; 2026 HireHub. Educational project.</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

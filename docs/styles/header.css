@@ -1,0 +1,81 @@
+/* ==================== FIXED HEADER ==================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 32px;
+  padding-right: 32px;
+  z-index: 100;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  font-size: 24px;
+  color: #2457c5;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  margin-left: 28px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  transition: color 0.15s;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #2457c5;
+}
+
+.github-button {
+  display: flex;
+  align-items: center;
+  background-color: #1a1a2e;
+  color: #ffffff;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-radius: 8px;
+  margin-left: 28px;
+  transition: background-color 0.15s;
+}
+
+.github-button:hover {
+  background-color: #2457c5;
+  color: #ffffff;
+}
+
+.github-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  filter: invert(1);
+}

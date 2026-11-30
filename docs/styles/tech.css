@@ -1,0 +1,62 @@
+/* ==================== TECH STACK ==================== */
+.tech-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-left: 80px;
+  padding-right: 80px;
+  background-color: #ffffff;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 28px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tech-card {
+  text-align: center;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 36px;
+  padding-bottom: 36px;
+  border-radius: 16px;
+  border: 1px solid #e8f0fe;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.tech-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(36, 87, 197, 0.1);
+}
+
+.tech-icon-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 16px;
+  background-color: #2457c5;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 14px;
+}
+
+.tech-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.tech-desc {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
